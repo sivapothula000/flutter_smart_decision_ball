@@ -1,17 +1,18 @@
-# magic_ball
+# 🎱 Smart Decision Ball
 
-A new Flutter project.
+A fun Flutter app inspired by the Magic 8 Ball — ask any question and get a random answer instantly!
 
-## Getting Started
+## 🚀 Features
+- Random answer generator using Dart's Random class
+- Clean UI with indigo theme
+- Interactive tap animation
 
-This project is a starting point for a Flutter application.
+## 🧩 Tech Stack
+- Flutter
+- Dart
+- Material Design
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-"# flutter_smar_decision_ball" 
+## 📱 How to Run
+```bash
+flutter pub get
+flutter run
